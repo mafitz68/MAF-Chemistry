@@ -52,6 +52,11 @@ add_website_css(
 )
 
 add_website_css(
+    "tr:nth-child(2) td",
+    "color: #087f8c; font-weight: bold;"
+)
+
+add_website_css(
     "th",
     "background-color: #183047; color: white; "
     "padding: 12px;"
@@ -566,34 +571,34 @@ def reactant_info(state: State) -> Page:
 
             Header("REACTANT 1"),
 
-            "Chemical formula:\n",
+            "\nChemical formula:",
             TextBox("r1_formula", "H2"),
 
-            "Balanced coefficient:\n",
+            "\nBalanced coefficient:",
             TextBox("r1_coefficient", 2.0, "number"),
 
-            "Molecular mass (g/mol):\n",
+            "\nMolecular mass (g/mol):",
             TextBox("r1_molar_mass", 2.016, "number"),
 
-            "Starting mass (g):\n",
+            "\nStarting mass (g):",
             TextBox("r1_mass", 10.0, "number"),
 
             HorizontalRule(),
 
             Header("REACTANT 2"),
 
-            "Chemical formula (leave blank if unused):\n",
+            "\nChemical formula (leave blank if unused):",
             TextBox("r2_formula", ""),
 
-            "Balanced coefficient (0 if unused):\n",
+            "\nBalanced coefficient (0 if unused):",
             TextBox("r2_coefficient", 0.0, "number"),
 
 
-            "Molecular mass (g/mol):\n",
+            "\nMolecular mass (g/mol):",
             TextBox("r2_molar_mass", 0.0, "number"),
 
 
-            "Starting mass (g):\n",
+            "\nStarting mass (g):",
             TextBox("r2_mass", 0.0, "number"),
 
             HorizontalRule(),
@@ -676,32 +681,32 @@ def product_info(state: State) -> Page:
 
             Header("PRODUCT 1"),
 
-            "Chemical formula:\n",
+            "\nChemical formula:",
             TextBox("p1_formula", "H2O"),
 
-            "Balanced coefficient:\n",
+            "\nBalanced coefficient:",
             TextBox("p1_coefficient", 2.0, "number"),
 
-            "Molecular mass (g/mol):\n",
+            "\nMolecular mass (g/mol):",
             TextBox("p1_molar_mass", 18.015, "number"),
 
-            "Harvested amount (g):\n",
+            "\nHarvested amount (g):",
             TextBox("p1_mass", 0.0, "number"),
 
             HorizontalRule(),
 
             Header("PRODUCT 2"),
 
-            "Chemical formula (leave blank if unused):\n",
+            "\nChemical formula (leave blank if unused):",
             TextBox("p2_formula", ""),
 
-            "Balanced coefficient (0 if unused):\n",
+            "\nBalanced coefficient (0 if unused):",
             TextBox("p2_coefficient", 0.0, "number"),
 
-            "Molecular mass (g/mol):\n",
+            "\nMolecular mass (g/mol):",
             TextBox("p2_molar_mass", 0.0, "number"),
 
-            "Harvested amount (g):\n",
+            "\nHarvested amount (g):",
             TextBox("p2_mass", 0.0, "number"),
 
             HorizontalRule(),
