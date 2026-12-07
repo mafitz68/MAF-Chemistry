@@ -42,9 +42,13 @@ Technical Implementation:
 *| Technology | Application |
 
 | Python | Core application logic and mathematical calculations |
+
 | Drafter 2.2.0 | Web application framework and page routing |
+
 | Dataclasses | Structured storage of chemical compounds and calculation results |
+
 | CSS | Interface styling and visual presentation |
+
 | Unit Testing | Verification of calculation functions and application routes |
 
 Application Architecture:
