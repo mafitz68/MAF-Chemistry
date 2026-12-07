@@ -39,7 +39,7 @@ Key Features:
 
 Technical Implementation:
 
-*| Technology | Application |
+| Technology* | Application* |
 
 | Python | Core application logic and mathematical calculations |
 
